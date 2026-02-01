@@ -28,10 +28,7 @@ func main() {
 		log.Error("failed to init sqlite storage", "path", cfg.StoragePath, "err", err)
 		os.Exit(1)
 	}
-
-	// TODO: init router: chi, "chi render"
-
-	// TODO: run server
+	_ = storage
 }
 
 func setupLogger(env string) *slog.Logger {
